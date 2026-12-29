@@ -7,6 +7,9 @@ die Versionierung folgt [Semantic Versioning](https://semver.org/lang/de/).
 
 ## [Unreleased]
 
+### Sonstiges
+- Bibliotheken für Verschlüsselung, Zeitplan und Excel-Import auf den neuesten Stand gebracht.
+
 ## [1.2.0] - 2026-11-17
 
 ### Geändert
